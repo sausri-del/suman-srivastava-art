@@ -7,7 +7,7 @@
   --bg-canvas: #F6F1E9;
   --bg-mat: #FBF9F4;
   --bg-band: #EDE5D8;
-  --bg-frame-well: #EFE8DC;
+  --bg-frame-well: #E5E1D9;
   --ink-primary: #1F1B17;
   --ink-secondary: #5C5349;
   --ink-muted: #85796C;
@@ -534,7 +534,7 @@ a {
 
 .museum-bevel {
   display: block;
-  padding: 6px;
+  padding: 3px;
   background-color: #F4EFE6;
   box-shadow: inset 0 1px 2px rgba(31, 27, 23, 0.08), inset 0 -1px 0 rgba(255, 255, 255, 0.7);
 }
@@ -599,17 +599,18 @@ a {
 }
 
 .hero-mat {
-  padding: clamp(18px, 2.4vw, 28px);
+  padding: clamp(8px, 1vw, 12px);
 }
 
 .hero-media-box {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
 }
 
 .hero-media-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background-color: var(--bg-frame-well);
 }
 
 .hero-frame-trigger:hover .museum-mat,
@@ -801,7 +802,7 @@ a {
 }
 
 .art-card-mat {
-  padding: clamp(14px, 1.8vw, 22px);
+  padding: clamp(8px, 1vw, 12px);
 }
 
 .art-card-media {
@@ -1017,7 +1018,11 @@ a {
 }
 
 .story-mat {
-  padding: clamp(16px, 2.2vw, 24px);
+  padding: clamp(16px, 2vw, 24px);
+}
+
+.story-mat .museum-bevel {
+  padding: 6px;
 }
 
 .story-media-box {
